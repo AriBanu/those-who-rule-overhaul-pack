@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Those Who Rule overhaul notes</title>
+<meta name="description" content="Everything the unofficial overhaul pack fixes, improves, and adds, and what can be switched off.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1826);--ink:light-dark(#14202f,#e8edf4);--soft:light-dark(#4b5a6c,#a9b7c8);--line:light-dark(#d5dce5,#2b3b50);--blue:#10294a;--mark:light-dark(#a34700,#ffab5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bree Serif",Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(27px,3.4vw,38px);margin-bottom:12px}h3{font-size:21px;margin:30px 0 6px}
+p{margin:0 0 14px;max-width:68ch}a{color:inherit}
+header{background:var(--blue);color:#f3f6fa;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);align-items:center}
+header div{padding:36px clamp(16px,4vw,64px)}header p{margin-top:16px}header p:last-child{margin-bottom:0}
+header img{width:100%;height:100%;min-height:300px;object-fit:cover;display:block}
+nav{display:flex;gap:4px;overflow-x:auto;padding:0 clamp(8px,4vw,56px);border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:1}
+nav a{flex:none;padding:12px 8px;text-decoration:none;font-weight:600}nav a:hover{text-decoration:underline}
+a:focus-visible{outline:3px solid var(--mark);outline-offset:-3px}
+section{padding:clamp(32px,5vw,64px) max(16px,calc((100vw - 1180px)/2))}
+section+section{border-top:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;margin-top:14px}
+th,td{text-align:left;vertical-align:top;padding:11px 20px 11px 0;border-top:1px solid var(--line)}
+thead th{border-top:0;color:var(--soft);font-weight:600;font-size:15px}td:first-child{font-weight:600}
+code{font:.86em/1.4 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+ul{margin:0 0 14px;padding-left:20px}li{margin:5px 0}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:24px 0}
+figure{margin:0}figure img{width:100%;height:auto;display:block;border-radius:4px}
+figcaption{color:var(--soft);font-size:15px;margin-top:6px}
+footer{background:var(--blue);color:#f3f6fa;padding:clamp(32px,5vw,56px) max(16px,calc((100vw - 1180px)/2))}
+@media(max-width:760px){header,.two,.pics{grid-template-columns:minmax(0,1fr)}header img{order:-1;min-height:0;height:auto}
+thead{display:none}tr{display:block;border-top:1px solid var(--line);padding:12px 0}td{display:block;border:0;padding:1px 0}td[data-l]::before{content:attr(data-l) ": ";color:var(--soft)}}
+</style>
+</head>
+<body>
+<header>
+<div>
+<h1>Everything I changed in Those Who Rule</h1>
+<p>Eldin, I love your game, and this is what came of it: a free fan mod called the Those Who Rule Unofficial Overhaul Pack. This page lists what it fixes, improves, and adds, so you know exactly what's in it.</p>
+<p>It isn't released yet. It's made for version 1.4.3, never edits your files, and most of it can be switched off.</p>
+<p>Ari</p>
+</div>
+<img src="img/28.jpg" alt="The game's main menu, with an added Mod Settings button" width="1400" height="788">
+</header>
+<nav aria-label="Sections"><a href="#fixes">Bug fixes</a><a href="#qol">Quality of life</a><a href="#features">New features</a><a href="#switches">What can be off</a><a href="#technical">How it works</a><a href="#ai">AI and credits</a></nav>
+
+<section id="fixes">
+<h2>Bugs I found in the base game, and fixed</h2>
+<p>I included the cause where I know it, in case any of this helps you. You're welcome to use all of it.</p>
+<table>
+<thead><tr><th style="width:23%">Bug</th><th style="width:47%">Cause</th><th>What the mod does</th></tr></thead>
+<tbody id="bugs"></tbody>
+</table>
+</section>
+
+<section id="qol">
+<h2>Quality of life</h2>
+<div class="two">
+<div>
+<h3>In battle</h3>
+<ul>
+<li>Enemy ranges stay on with one tap, for all enemies or only the ones you mark</li>
+<li>Target lines show who can attack a tile, and each enemy's most likely target</li>
+<li>When choosing a facing, the front is blue and the back is orange, instead of all yellow</li>
+<li>Hold a button to play at 2.5, 4, or 6 times the speed</li>
+<li>Talking no longer ends a character's turn</li>
+<li>Retry a story battle with the same setup, with or without the EXP</li>
+</ul>
+</div>
+<div>
+<h3>Menus and saving</h3>
+<ul>
+<li>Labels for the loaded save and the most recent one</li>
+<li>Save to any slot from the management screen</li>
+<li>The last team is selected again for the next battle</li>
+<li>Short explanations for your menus, settings, and new game options</li>
+<li>A warning if someone goes into battle without a weapon</li>
+<li>Double-click an item category to see only that kind</li>
+<li>A Close button in the shop, and Quit on the management screen</li>
+<li>Switch between mouse and gamepad without losing your place</li>
+</ul>
+</div>
+</div>
+<div class="pics">
+<figure><img loading="lazy" src="img/06.jpg" alt="Purple tiles show the ranges of all enemies" width="1400" height="788"><figcaption>All enemy ranges, kept on with one tap</figcaption></figure>
+<figure><img loading="lazy" src="img/29.jpg" alt="Orange tiles show the range of one marked enemy" width="1400" height="788"><figcaption>The range of one marked enemy</figcaption></figure>
+<figure><img loading="lazy" src="img/25.jpg" alt="Lines run from enemies to a tile" width="1400" height="788"><figcaption>Target lines, before stepping on a tile</figcaption></figure>
+<figure><img loading="lazy" src="img/07.jpg" alt="Blue tiles in front of a unit, and orange tiles behind it" width="1400" height="788"><figcaption>Facing: blue in front, orange behind</figcaption></figure>
+</div>
+</section>
+
+<section id="features">
+<h2>New features</h2>
+<h3>Optional battles between chapters</h3>
+<p>From Chapter 3 on, the management screen has a Training button. Your story chapters stay as you made them.</p>
+<ul>
+<li><b>Training Battles:</b> up to 82 maps, random enemies near the team's level, small side objectives, and a reward</li>
+<li><b>Attrition Battles:</b> your story maps from Chapters 1 to 19, with 25 to 30 enemies. Each opens after its chapter is won</li>
+<li><b>Challenge Battles:</b> rescue, escort, or back up a stranger, who can then join the team</li>
+<li><b>Maps:</b> 34 are new, built from your own scenery. Many of the others are parts of your story maps. Day, dusk, night, and rain change how they look</li>
+<li><b>Merchants:</b> they visit some of these battles, and the rare one sells seven new items</li>
+</ul>
+<div class="pics">
+<figure><img loading="lazy" src="img/20.jpg" alt="A battle across ships at night in the rain" width="1400" height="788"><figcaption>A new map: ships at night, in the rain</figcaption></figure>
+<figure><img loading="lazy" src="img/21.jpg" alt="A battle in a ruined keep" width="1400" height="788"><figcaption>A new map: Ruined Keep</figcaption></figure>
+<figure><img loading="lazy" src="img/22.jpg" alt="A battle in a fish market" width="1400" height="788"><figcaption>A new map: Fish Market</figcaption></figure>
+<figure><img loading="lazy" src="img/03.jpg" alt="The rare merchant offers to trade" width="1400" height="788"><figcaption>The rare merchant</figcaption></figure>
+</div>
+<h3>Characters</h3>
+<ul>
+<li>Recolor cloth, trim, metal, leather, hair, and eyes, or use another model from the game</li>
+<li>Hire up to 10 recruits, men and women, and rename or dismiss them</li>
+<li>Unlock story characters early, with their names hidden until the player asks</li>
+<li>Up to 10 abilities per character</li>
+<li>Leave the main characters out of story battles, and let anyone start the recruiting talks that only Slyker could</li>
+</ul>
+<div class="pics">
+<figure><img loading="lazy" src="img/04.jpg" alt="Edward in blue and gold, beside a list of looks" width="1400" height="925"><figcaption>Customize, with a ready-made look</figcaption></figure>
+<figure><img loading="lazy" src="img/30.jpg" alt="A woman recruit in recolored armor" width="1400" height="788"><figcaption>A recruit in a recolored outfit</figcaption></figure>
+</div>
+<h3>Off until the player turns them on</h3>
+<ul>
+<li><b>Rewind:</b> go back to an earlier turn or action, unlimited or with 1 to 10 uses per battle</li>
+<li><b>Critical hits:</b> double damage for both sides, with a portrait cut-in</li>
+<li><b>Debug menu:</b> test options, and an editor for levels, stats, growths, abilities, items, and Denari. It warns first, and backs up the saves</li>
+</ul>
+<div class="pics">
+<figure><img loading="lazy" src="img/26.jpg" alt="A list of moments to go back to" width="1400" height="788"><figcaption>Rewind</figcaption></figure>
+<figure><img loading="lazy" src="img/27.jpg" alt="Edward's portrait cuts across the screen" width="1400" height="788"><figcaption>The critical hit cut-in</figcaption></figure>
+</div>
+</section>
+
+<section id="switches">
+<h2>It's modular, so players choose how much they want</h2>
+<p>Nearly everything that changes how the game plays has a switch, or does nothing until it's used. A few fixes and menu improvements are always on.</p>
+<h3>Has its own switch in Mod Settings</h3>
+<table>
+<thead><tr><th style="width:26%">Part</th><th style="width:20%">At first</th><th>When it's off</th></tr></thead>
+<tbody id="parts"></tbody>
+</table>
+<div class="two">
+<div>
+<h3>Does nothing until it's used</h3>
+<ul>
+<li>Training, Attrition, and Challenge Battles</li>
+<li>Recruits, and unlocking characters early</li>
+<li>Recolors and other models</li>
+<li>The new items</li>
+<li>The editor in the debug menu</li>
+<li>The added ways to retry a story battle</li>
+</ul>
+</div>
+<div>
+<h3>Always on</h3>
+<ul>
+<li>The bug fixes, except the ones for fixed growths</li>
+<li>Save slot labels, and saving to any slot</li>
+<li>The Close and Quit buttons, and the item category double-click</li>
+<li>Taking turns with mouse and gamepad</li>
+<li>The warning before a battle</li>
+<li>Automatic save backups</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="technical">
+<h2>How it works with your game</h2>
+<ul>
+<li>It's a BepInEx 5 plugin. It hooks into the game in memory with Harmony prefixes and postfixes, and never edits the game's own files.</li>
+<li>It never goes online.</li>
+<li>Saves still load without the mod. What it needs to remember goes into separate entries that the game never reads.</li>
+<li>Changes to levels, stats, and gear are part of the save, so they stay after the mod is removed.</li>
+<li>Training runs on a copy of the save. While a battle is going on, writing to the save slots is blocked.</li>
+<li>If a player with the mod reports a bug to you, <code>BepInEx\LogOutput.log</code> in the game folder shows that it's installed. Please send mod problems my way.</li>
+</ul>
+<p><b>Tested so far:</b> in the game on Windows, up to version 1.16.2, and with automated checks. The mod hasn't been tried on a Steam Deck yet.</p>
+</section>
+
+<section id="ai">
+<h2>AI and credits</h2>
+<p>I used Claude, an AI by Anthropic. It wrote the code and the mod's menu text to my direction, and helped with debugging, testing, and this page. The ideas, the direction, and the final say on every feature are mine.</p>
+<p>There's no AI-generated art. The mod uses the art that's already in your game. It recolors some of it, combines parts of existing portraits for some recruits, builds maps from your scenery, and adds a few plain shapes, such as raindrops.</p>
+<p>The page for the mod credits you first, and says clearly that this is a fan project that you didn't make or endorse. It also credits BepInEx, Harmony, and jpnormalmodaccount, whose two mods cover some of the same ground.</p>
+</section>
+
+<footer>
+<h2>Thank you for making this game</h2>
+<p>Nobody builds this much on top of a game they don't love. If there's anything here you'd like changed, credited differently, or left out, tell me, and I'll take care of it before it goes up.</p>
+</footer>
+
+<script>
+{
+const bugs=[
+["New game stuck on a black screen","<code>BaseMenuUIController.inBase</code> stays true after going from the management screen to the main menu. Loading a save resets it, but <code>NewGameOptions.StartNewGame</code> doesn't, so the first scene never begins.","Resets it, and the other leftover chapter state, before a new game starts"],
+["Fixed growths: taking off a growth ring stalls level ups","<code>LevelUpUIController.ShouldLevelUpStat</code> applies the current growth rate, ring included, to every level gained so far. Without the ring, the stat then counts as ahead.","Remembers what a ring earned while it was worn"],
+["Fixed growths: heavy gear and starving skew level ups","Both lower the current stat, which the same check compares with the expected one.","Ignores both when deciding"],
+["Snake Effigy poisons allies","<code>SnakeEffigyAbility.StartOfTurnEffect</code> poisons any unit on the three tiles, without checking its side. I haven't seen the campaign hand the item out.","Poisons only enemies"],
+["A conversation shows up in the next save","Going to the main menu during a conversation leaves it open in the dialogue system.","Closes it once the main menu has loaded"],
+["Gamepad: item lists jump or skip rows","The list used for the gamepad is sorted again for each added item, but only the new row moves on screen, so the two orders drift apart. A row is also skipped after an item leaves the list.","Keeps both in the same order"],
+["Gamepad: new game options only go one way","Only the right arrows are in the gamepad's button list.","Left and right each use their own arrow"],
+["Gamepad: selection goes back to the first button","The slightest mouse movement takes over from the gamepad.","Only real mouse movement takes over"],
+["Slow save and load pages","Each save file is read twice from start to end, just to show its chapter and difficulty.","Reads only the start of the file"],
+["Slow shop on the management screen","The rows for everything in storage are built before the shop opens.","Shows the first rows at once, and adds the rest while it's open"],
+["Stretched item pictures in tooltips","The pictures don't keep their proportions, and stretch to the height of the text.","Turns on <code>preserveAspect</code>"],
+["Tooltips off screen, or missing on part of a row","Some land outside the screen or on top of what they explain. A few decorations also catch the mouse in front of a row.","Moves those tooltips, and lets the mouse through the decorations"]];
+const parts=[
+["Quick Battle","On","The button does nothing extra"],
+["Enemy Range Button","On","Ranges show only while the button is held, as in your version"],
+["Target Lines","On","No lines"],
+["Facing Colors","On","All tiles are yellow, as in your version"],
+["Act After Talking","On","Talking ends the turn"],
+["Anyone Can Recruit","On","Only Slyker can start those talks"],
+["Main characters can stay home","Off","Slyker, Marcus, and Illyana are required"],
+["Growth Ring Fix","On","Fixed growths work as in your version"],
+["Remember Last Team","On","The game picks the team"],
+["Tips on Game Menus","On","No added explanations on your menus"],
+["Rewind","Off","Not offered"],
+["Critical Hits","Off","No critical hits"],
+["Debug options","Off","Each one has its own switch"],
+["Training rewards","On","No Denari, items, rare drops, or objectives"],
+["Training EXP, Denari, and weapon EXP","Normal","Each can be lowered, raised, or turned off"],
+["Merchants, objectives, and rare drops","On","Each can be turned off separately"],
+["Time of day and weather","Random","Can stay as in the story. Story battles never change"],
+["Each training map","On","Any map can be left out, but one always stays"]];
+const rows=(id,data,a,b)=>document.getElementById(id).innerHTML=data.map(r=>`<tr><td>${r[0]}</td><td data-l="${a}">${r[1]}</td><td data-l="${b}">${r[2]}</td></tr>`).join('');
+rows('bugs',bugs,'Cause','Fix');rows('parts',parts,'At first','When off');
+}
+</script>
+</body>
+</html>
