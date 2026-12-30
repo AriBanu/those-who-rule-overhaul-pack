@@ -6,4 +6,4 @@ A free, unofficial fan mod for Those Who Rule. It adds battles between chapters,
 
 **[See everything it does, with pictures](https://aribanu.github.io/those-who-rule-overhaul-pack/)**
 
-The mod isn't out yet. This is a fan project by Ari, and isn't made or endorsed by the developer of the game.
+This is a fan project by Ari, and isn't made or endorsed by the developer of the game.
