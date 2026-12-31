@@ -2,6 +2,8 @@
 
 A free, unofficial fan mod for Those Who Rule. It adds battles between chapters, recolors, recruits, quality of life updates, bug fixes for the original game, and settings to switch most of it off.
 
+**The developer of Those Who Rule loves it too.** He's seen the mod, and he can't wait for you to try it.
+
 | The game | The mod |
 | --- | --- |
 | 1.4.3 | 1.20.1 |
@@ -16,4 +18,4 @@ Your saves still load if you remove the mod. Its characters and items stay hidde
 
 **[See everything it does, with pictures](https://aribanu.github.io/those-who-rule-overhaul-pack/)**
 
-This is a fan project by Ari, and isn't made or endorsed by the developer of the game.
+This is a fan project by Ari. It isn't made by the developer of the game, and it isn't an official part of it.
