@@ -10,9 +10,9 @@ A free, unofficial fan mod for Those Who Rule. It adds battles between chapters,
 
 | The game | The mod |
 | --- | --- |
-| 1.4.3 | 1.21.0 |
+| 1.4.3 | 1.22.0 |
 
-These are two separate numbers, so they aren't supposed to match. The game is on version 1.4.3, and isn't likely to change much from here. The mod's own number goes up whenever something is added or fixed. **Mod 1.21.0 is made for game 1.4.3.**
+These are two separate numbers, so they aren't supposed to match. The game is on version 1.4.3, and isn't likely to change much from here. The mod's own number goes up whenever something is added or fixed. **Mod 1.22.0 is made for game 1.4.3.**
 
 **[Download the latest version](https://github.com/AriBanu/those-who-rule-overhaul-pack/releases/latest)**. The installer works on Windows and Steam Deck, and backs up your saves first.
 
