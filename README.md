@@ -4,6 +4,10 @@ A free, unofficial fan mod for Those Who Rule. It adds battles between chapters,
 
 **The developer of Those Who Rule loves it too.** He's seen the mod, and he can't wait for you to try it.
 
+> "Waking up to find out someone put in this amount of effort and care into modding the game I've worked on for so long was an amazing feeling. My interest in coding started with modding the games I loved, so it's a cool full-circle moment seeing someone interested in doing the same to Those Who Rule, especially in a genre as niche as ours. Thank you Ari for putting your love and energy into this project."
+>
+> Eldin Turulja, developer of Those Who Rule
+
 | The game | The mod |
 | --- | --- |
 | 1.4.3 | 1.21.0 |
